@@ -1,0 +1,80 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Moodix KO23BT1100W Beyaz Bluetooth Kulak Üstü Kulaklık",
+      "category": "Kulaklık",
+      "price": 1199.99,
+      "description": "Yüksek ses kaliteli, gürültü engelleyici kablosuz kulaklık.",
+      "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/780293040/780293040_0_MC/191482ccd0684333a6d591c5b4ec6817.jpg"
+    },
+    {
+      "id": "2",
+      "name": "JBL Tune 310C USB-C Kulak İçi Beyaz Kulaklık",
+      "category": "Kulaklık",
+      "price": 899.99,
+      "description": "Teknik Özellikler\n\nAğırlık: 14,3\nBağlantı Teknolojisi: Kablolu Beyaz\nÜrün Rengi: Beyaz\nKulaklık Hassasiyeti: 98\n",
+      "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/125049920/125049920_0_MC/87868930.png"
+    },
+    {
+      "id": "3",
+      "name": "Huawei Watch GT3 Pro 46mm Titanyum Kasa Siyah Kauçuk Kayış",
+      "category": "Akıllı Saat",
+      "price": 2499.99,
+      "description": "Spor takibi ve sağlık ölçümü yapan şık akıllı saat.",
+      "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/145078622/145078622_0_MC/62757950.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Preo PREO MCS-1103 15.6 MYCASE ECO NOTEBOOK SIRT ÇANTASI SIYAH",
+      "category": "Aksesuar",
+      "price": 449.99,
+      "description": "15.6 inç laptop bölmeli, su geçirmez kumaş.",
+      "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/125049522/125049522_0_MC/115846630.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Logitech M240 Sessiz Kablosuz Pudra Pembe Mouse",
+      "category": "Bilgisayar",
+      "price": 849.99,
+      "description": "16000 DPI, RGB aydınlatmalı ergonomik tasarım.",
+      "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/125349171/125349171_0_MC/102674127.png"
+    },
+    {
+      "id": "6",
+      "name": "Lenovo 300 Wireless Arktık Gri Compact Mouse",
+      "category": "Bilgisayar",
+      "price": 449.99,
+      "description": "",
+      "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/125349696/125349696_0_MC/84090890.png"
+    },
+    {
+      "id": "7",
+      "name": "Samsung Galaxy Watch6 40mm Akıllı Saat Siyah",
+      "category": "Akıllı Saat",
+      "price": 6.999,
+      "description": "",
+      "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/145062073/145062073_0_MC/78645084.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "13eb",
+      "orderDate": "2026-02-06T22:10:06.555369",
+      "totalAmount": 2099.98,
+      "items": [
+        {
+          "id": "1",
+          "name": "Moodix KO23BT1100W Beyaz Bluetooth Kulak Üstü Kulaklık",
+          "price": 1199.99
+        },
+        {
+          "id": "2",
+          "name": "JBL Tune 310C USB-C Kulak İçi Beyaz Kulaklık",
+          "price": 899.99
+        }
+      ],
+      "status": "Hazırlanıyor"
+    }
+  ]
+}
